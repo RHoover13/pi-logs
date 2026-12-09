@@ -1,23 +1,24 @@
-== 2026-12-07T20:49:38-05:00 ==
- 20:49:38 up 1 day,  4:18,  2 users,  load average: 0.25, 0.15, 0.10
+== 2026-12-08T21:10:33-05:00 ==
+ 21:10:33 up 2 days,  4:39,  2 users,  load average: 0.16, 0.13, 0.15
                total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       320Mi       1.1Gi       9.1Mi       2.4Gi       3.4Gi
+Mem:           3.7Gi       452Mi       377Mi       9.3Mi       3.0Gi       3.3Gi
 Swap:          2.0Gi          0B       2.0Gi
 Filesystem      Size  Used Avail Use% Mounted on
-/dev/sda2       917G  3.6G  877G   1% /
-temp=36.5'C
+/dev/sda2       917G  6.1G  874G   1% /
+temp=31.1'C
 throttled=0x0
 -- top memory --
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root        3844  0.1  2.7 2448608 105652 ?      Ssl  Dec06   2:14 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
-root        3607  0.1  1.3 2043440 52944 ?       Ssl  Dec06   3:02 /usr/bin/containerd
-ryan       10270  0.0  0.8  43916 32640 ?        Ss   19:35   0:01 python -m pts scheduler
-root        1848  0.0  0.5 342456 20664 ?        Ssl  Dec06   0:44 /usr/sbin/NetworkManager --no-daemon
-root           1  0.0  0.3  25308 14876 ?        Ss   Dec06   0:15 /sbin/init resize
-root        1787  0.0  0.3 408724 13920 ?        Ssl  Dec06   0:03 /usr/libexec/udisks2/udisksd
-ryan        9020  0.0  0.3  23140 12344 ?        Ss   19:00   0:00 /usr/lib/systemd/systemd --user
-root        1850  0.0  0.3  18612 12180 ?        Ss   Dec06   0:01 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
-root       10509  0.0  0.3  21748 12020 ?        Ss   19:39   0:00 sshd-session: ryan [priv]
+root       11566  0.4  4.5 32618364 178192 ?     Ssl  Dec07   6:34 uptime-kuma
+root        3844  0.1  2.7 2523168 106732 ?      Ssl  Dec06   4:36 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        3607  0.1  1.1 2118384 45668 ?       Ssl  Dec06   6:10 /usr/bin/containerd
+root       11195  0.0  1.1 1288712 43124 ?       Ssl  Dec07   1:10 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
+ryan       10270  0.0  0.8 117724 32672 ?        Ssl  Dec07   0:01 python -m pts scheduler
+root        1848  0.0  0.5 342668 20900 ?        Ssl  Dec06   1:22 /usr/sbin/NetworkManager --no-daemon
+root           1  0.0  0.3  25308 14888 ?        Ss   Dec06   0:18 /sbin/init resize
+root        1787  0.0  0.3 408724 13920 ?        Ssl  Dec06   0:05 /usr/libexec/udisks2/udisksd
+ryan        9020  0.0  0.3  23140 12344 ?        Ss   Dec07   0:00 /usr/lib/systemd/systemd --user
 -- docker --
-CONTAINER ID   NAME      CPU %     MEM USAGE / LIMIT   MEM %     NET I/O         BLOCK I/O   PIDS
-d3fbfe06510c   pts       0.00%     0B / 0B             0.00%     4.33kB / 126B   0B / 0B     1
+CONTAINER ID   NAME          CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O     PIDS
+32ec846ec6ce   uptime-kuma   0.18%     0B / 0B             0.00%     151kB / 893kB     0B / 0B       19
+d3fbfe06510c   pts           0.00%     0B / 0B             0.00%     74.4MB / 5.78MB   33.5MB / 0B   2
