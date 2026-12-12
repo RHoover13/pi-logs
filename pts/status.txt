@@ -1,18 +1,18 @@
-== 2026-12-11T21:41:30-05:00 ==
- 21:41:30 up 5 days,  5:10,  1 user,  load average: 0.60, 0.28, 0.18
+== 2026-12-11T21:43:11-05:00 ==
+ 21:43:11 up 5 days,  5:11,  1 user,  load average: 0.26, 0.25, 0.18
                total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       472Mi       386Mi        11Mi       2.9Gi       3.2Gi
+Mem:           3.7Gi       476Mi       383Mi        11Mi       2.9Gi       3.2Gi
 Swap:          2.0Gi          0B       2.0Gi
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda2       917G  6.4G  874G   1% /
-temp=38.9'C
+temp=39.4'C
 throttled=0x0
 -- top memory --
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root       11566  0.4  4.6 32620156 179460 ?     Ssl  Dec07  25:20 uptime-kuma
-root        3844  0.1  2.8 2818592 108716 ?      Ssl  Dec06  10:46 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
-root        3607  0.1  1.3 2266224 52048 ?       Ssl  Dec06  12:10 /usr/bin/containerd
-root       11195  0.0  1.1 1288712 46452 ?       Ssl  Dec07   4:54 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
+root       11566  0.4  4.6 32620156 179460 ?     Ssl  Dec07  25:21 uptime-kuma
+root        3844  0.1  2.8 2818592 108720 ?      Ssl  Dec06  10:46 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        3607  0.1  1.3 2266224 51360 ?       Ssl  Dec06  12:11 /usr/bin/containerd
+root       11195  0.0  1.2 1288712 46764 ?       Ssl  Dec07   4:54 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
 ryan       10270  0.0  0.8 117724 32672 ?        Ssl  Dec07   0:02 python -m pts scheduler
 root        1848  0.0  0.5 342868 21120 ?        Ssl  Dec06   3:16 /usr/sbin/NetworkManager --no-daemon
 root           1  0.0  0.3  25308 14888 ?        Ss   Dec06   0:26 /sbin/init resize
@@ -20,6 +20,6 @@ root        1787  0.0  0.3 408724 13920 ?        Ssl  Dec06   0:12 /usr/libexec/
 root        1850  0.0  0.3  18612 12180 ?        Ss   Dec06   0:05 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
 -- docker --
 CONTAINER ID   NAME          CPU %     MEM USAGE / LIMIT   MEM %     NET I/O          BLOCK I/O     PIDS
-459a970bda84   pihole        0.08%     0B / 0B             0.00%     5.52MB / 10MB    0B / 0B       25
-32ec846ec6ce   uptime-kuma   0.17%     0B / 0B             0.00%     466kB / 1.38MB   0B / 0B       19
+459a970bda84   pihole        0.06%     0B / 0B             0.00%     5.52MB / 10MB    0B / 0B       25
+32ec846ec6ce   uptime-kuma   0.16%     0B / 0B             0.00%     466kB / 1.38MB   0B / 0B       19
 d3fbfe06510c   pts           0.00%     0B / 0B             0.00%     294MB / 20.1MB   34.8MB / 0B   2
