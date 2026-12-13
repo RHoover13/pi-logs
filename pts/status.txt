@@ -1,7 +1,7 @@
-== 2026-12-12T19:00:02-05:00 ==
- 19:00:02 up 6 days,  2:28,  0 users,  load average: 0.49, 0.32, 0.27
+== 2026-12-12T20:00:02-05:00 ==
+ 20:00:02 up 6 days,  3:28,  0 users,  load average: 0.15, 0.22, 0.20
                total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       1.1Gi       188Mi        15Mi       2.5Gi       2.6Gi
+Mem:           3.7Gi       1.2Gi       181Mi        15Mi       2.5Gi       2.5Gi
 Swap:          2.0Gi          0B       2.0Gi
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda2       917G   11G  870G   2% /
@@ -9,19 +9,19 @@ temp=39.4'C
 throttled=0x0
 -- top memory --
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root      241799  2.2 14.8 2506700 577700 ?      Ssl  Dec11  26:54 python3 -P -m homeassistant --config /config
-ryan      237973  0.3  5.3 9948816 205792 ?      Ssl  Dec11   4:06 node --enable-source-maps /app/node_modules/matter-server/dist/esm/MatterServer.js
-root       11566  0.4  4.4 32617160 171972 ?     Ssl  Dec07  34:02 uptime-kuma
-root        3844  0.1  2.8 2818912 109892 ?      Ssl  Dec06  14:13 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
-root        3607  0.2  1.3 2400544 51164 ?       Ssl  Dec06  17:36 /usr/bin/containerd
-root       11195  0.1  1.2 1288968 48348 ?       Ssl  Dec07   7:17 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
+root      241799  2.2 14.9 2507092 579584 ?      Ssl  Dec11  28:11 python3 -P -m homeassistant --config /config
+ryan      237973  0.3  5.3 9948816 205804 ?      Ssl  Dec11   4:14 node --enable-source-maps /app/node_modules/matter-server/dist/esm/MatterServer.js
+root       11566  0.4  4.5 32619720 174732 ?     Ssl  Dec07  34:27 uptime-kuma
+root        3844  0.1  2.8 2818912 109884 ?      Ssl  Dec06  14:20 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        3607  0.2  1.3 2400544 51364 ?       Ssl  Dec06  17:42 /usr/bin/containerd
+root       11195  0.1  1.2 1288968 48348 ?       Ssl  Dec07   7:24 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
 ryan       10270  0.0  0.8 117724 32672 ?        Ssl  Dec07   0:02 python -m pts scheduler
-root        1848  0.1  0.5 342868 21136 ?        Ssl  Dec06  17:27 /usr/sbin/NetworkManager --no-daemon
-root      241837  0.0  0.4 1278844 17920 ?       Sl   Dec11   0:09 /bin/go2rtc -c /tmp/go2rtc-0ywwy0d7/go2rtc_07u8phjd.yaml
+root        1848  0.2  0.5 342868 21136 ?        Ssl  Dec06  18:09 /usr/sbin/NetworkManager --no-daemon
+root      241837  0.0  0.4 1278844 17928 ?       Sl   Dec11   0:10 /bin/go2rtc -c /tmp/go2rtc-0ywwy0d7/go2rtc_07u8phjd.yaml
 -- docker --
 CONTAINER ID   NAME            CPU %     MEM USAGE / LIMIT   MEM %     NET I/O           BLOCK I/O     PIDS
-c404a26f969e   matter-server   0.23%     0B / 0B             0.00%     0B / 0B           48.2MB / 0B   11
-e48af70a1f92   homeassistant   0.96%     0B / 0B             0.00%     0B / 0B           69.6MB / 0B   41
-459a970bda84   pihole          0.10%     0B / 0B             0.00%     12.9MB / 30.1MB   6.88MB / 0B   25
-32ec846ec6ce   uptime-kuma     0.22%     0B / 0B             0.00%     36.2MB / 7.32MB   35.2MB / 0B   19
+c404a26f969e   matter-server   0.00%     0B / 0B             0.00%     0B / 0B           48.2MB / 0B   11
+e48af70a1f92   homeassistant   0.86%     0B / 0B             0.00%     0B / 0B           69.6MB / 0B   41
+459a970bda84   pihole          0.10%     0B / 0B             0.00%     13.2MB / 31.1MB   6.88MB / 0B   25
+32ec846ec6ce   uptime-kuma     0.23%     0B / 0B             0.00%     38MB / 7.6MB      35.2MB / 0B   19
 d3fbfe06510c   pts             0.00%     0B / 0B             0.00%     295MB / 20.1MB    37.9MB / 0B   2
