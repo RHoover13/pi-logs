@@ -1,5 +1,5 @@
-== 2026-12-13T04:00:02-05:00 ==
- 04:00:02 up  6:42,  0 users,  load average: 0.20, 0.18, 0.18
+== 2026-12-13T05:00:01-05:00 ==
+ 05:00:01 up  7:42,  0 users,  load average: 0.24, 0.22, 0.19
                total        used        free      shared  buff/cache   available
 Mem:           3.7Gi       1.1Gi       1.0Gi        11Mi       1.6Gi       2.6Gi
 Swap:          2.0Gi          0B       2.0Gi
@@ -9,21 +9,21 @@ temp=38.9'C
 throttled=0x0
 -- top memory --
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root        2256  2.2 13.8 2508828 539568 ?      Ssl  Dec12   9:03 python3 -P -m homeassistant --config /config
-ryan        1692  0.4  5.2 9944908 205060 ?      Ssl  Dec12   1:46 node --enable-source-maps /app/node_modules/matter-server/dist/esm/MatterServer.js
-root       18975  0.7  4.7 32622444 185656 ?     Ssl  Dec12   1:58 uptime-kuma
-root        1174  0.5  2.8 3112740 109900 ?      Ssl  Dec12   2:19 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
-root        1098  0.5  1.6 2251648 65992 ?       Ssl  Dec12   2:09 /usr/bin/containerd
-root        1091  0.2  1.2 1354320 48500 ?       Ssl  Dec12   1:02 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
-root       19016  0.0  0.8 1295324 32832 ?       Ssl  Dec12   0:05 /beszel serve --http=0.0.0.0:8090
+root        2256  2.2 14.2 2521552 552856 ?      Ssl  Dec12  10:17 python3 -P -m homeassistant --config /config
+ryan        1692  0.4  5.2 9944908 205276 ?      Ssl  Dec12   1:58 node --enable-source-maps /app/node_modules/matter-server/dist/esm/MatterServer.js
+root       18975  0.7  4.7 32622444 185848 ?     Ssl  Dec12   2:23 uptime-kuma
+root        1174  0.5  2.8 3112740 110156 ?      Ssl  Dec12   2:39 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        1098  0.5  1.6 2251648 64020 ?       Ssl  Dec12   2:27 /usr/bin/containerd
+root        1091  0.2  1.2 1354320 48940 ?       Ssl  Dec12   1:09 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
+root       19016  0.0  0.8 1295324 32948 ?       Ssl  Dec12   0:06 /beszel serve --http=0.0.0.0:8090
 ryan        1707  0.0  0.8 117724 32664 ?        Ssl  Dec12   0:02 python -m pts scheduler
-root         667  1.1  0.5 342636 20832 ?        Ssl  Dec12   4:34 /usr/sbin/NetworkManager --no-daemon
+root         667  1.1  0.5 342636 20832 ?        Ssl  Dec12   5:14 /usr/sbin/NetworkManager --no-daemon
 -- docker --
 CONTAINER ID   NAME            CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
-77b9946dd243   beszel-agent    0.00%     21.08MiB / 3.706GiB   0.56%     0B / 0B           14.9MB / 0B       11
-979a8827df79   beszel          0.00%     10.79MiB / 3.706GiB   0.28%     835kB / 200kB     0B / 19.8MB       9
-c404a26f969e   matter-server   0.00%     238.5MiB / 3.706GiB   6.29%     0B / 0B           107MB / 799kB     11
-e48af70a1f92   homeassistant   1.09%     653.5MiB / 3.706GiB   17.22%    0B / 0B           312MB / 101MB     45
-459a970bda84   pihole          0.10%     42.78MiB / 3.706GiB   1.13%     2.77MB / 6.09MB   60.4MB / 22.5MB   19
-32ec846ec6ce   uptime-kuma     0.21%     131.5MiB / 3.706GiB   3.47%     6.99MB / 1.3MB    0B / 51.9MB       19
-d3fbfe06510c   pts             0.00%     34.86MiB / 3.706GiB   0.92%     534kB / 126B      36MB / 16.2MB     2
+77b9946dd243   beszel-agent    0.00%     21.15MiB / 3.706GiB   0.56%     0B / 0B           14.9MB / 0B       11
+979a8827df79   beszel          0.00%     10.84MiB / 3.706GiB   0.29%     1.03MB / 239kB    0B / 24.6MB       9
+c404a26f969e   matter-server   0.00%     238.7MiB / 3.706GiB   6.29%     0B / 0B           107MB / 848kB     11
+e48af70a1f92   homeassistant   0.84%     666.6MiB / 3.706GiB   17.57%    0B / 0B           316MB / 131MB     45
+459a970bda84   pihole          0.13%     41.76MiB / 3.706GiB   1.10%     3.09MB / 7MB      60.5MB / 36.9MB   19
+32ec846ec6ce   uptime-kuma     0.21%     131.7MiB / 3.706GiB   3.47%     8.66MB / 1.57MB   0B / 64.4MB       19
+d3fbfe06510c   pts             0.00%     34.86MiB / 3.706GiB   0.92%     610kB / 126B      36MB / 16.2MB     2
