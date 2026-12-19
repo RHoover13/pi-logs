@@ -1,30 +1,30 @@
-== 2026-12-19T00:00:02-05:00 ==
- 00:00:02 up  8:23,  0 users,  load average: 0.16, 0.21, 0.24
+== 2026-12-19T01:00:01-05:00 ==
+ 01:00:01 up  9:23,  0 users,  load average: 0.27, 0.26, 0.26
                total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       1.2Gi       1.1Gi        32Mi       1.6Gi       2.5Gi
+Mem:           3.7Gi       1.2Gi       1.0Gi        35Mi       1.6Gi       2.5Gi
 Swap:          2.0Gi          0B       2.0Gi
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda2       917G   13G  868G   2% /
-temp=35.5'C
+temp=38.4'C
 throttled=0x0
 -- top memory --
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root        2444  1.9 14.5 2504648 566312 ?      Ssl  Dec18   9:38 python3 -P -m homeassistant --config /config
-ryan        1977  0.4  5.4 9951496 211980 ?      Ssl  Dec18   2:21 node --enable-source-maps /app/node_modules/matter-server/dist/esm/MatterServer.js
-root       96596  2.3  4.4 32618892 173532 ?     Ssl  Dec18   0:13 uptime-kuma
-root        1154  0.7  2.9 3055824 113940 ?      Ssl  Dec18   3:36 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
-root        1082  0.6  1.6 2416112 64952 ?       Ssl  Dec18   3:17 /usr/bin/containerd
-root        1070  0.2  1.3 1354832 51860 ?       Ssl  Dec18   1:13 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
+root        2444  1.8 14.5 2505204 567020 ?      Ssl  Dec18  10:26 python3 -P -m homeassistant --config /config
+ryan        1977  0.4  5.4 9951752 212228 ?      Ssl  Dec18   2:33 node --enable-source-maps /app/node_modules/matter-server/dist/esm/MatterServer.js
+root       96596  0.9  4.6 32623632 182276 ?     Ssl  Dec18   0:38 uptime-kuma
+root        1154  0.7  2.9 3055824 113972 ?      Ssl  Dec18   4:00 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        1082  0.6  1.6 2416112 64552 ?       Ssl  Dec18   3:39 /usr/bin/containerd
+root        1070  0.2  1.3 1354832 51292 ?       Ssl  Dec18   1:21 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
 ryan        1964  0.0  0.8 117936 32756 ?        Ssl  Dec18   0:02 python -m pts scheduler
-root       96636  0.1  0.8 1359652 31628 ?       Ssl  Dec18   0:00 /beszel serve --http=0.0.0.0:8090
-root         633  0.9  0.6 345164 23436 ?        Ssl  Dec18   4:41 /usr/sbin/NetworkManager --no-daemon
+root       96636  0.0  0.8 1360708 32528 ?       Ssl  Dec18   0:01 /beszel serve --http=0.0.0.0:8090
+root         633  0.8  0.6 345560 23884 ?        Ssl  Dec18   5:02 /usr/sbin/NetworkManager --no-daemon
 -- docker --
 CONTAINER ID   NAME            CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
 4ec8adae9c11   pts-intraday    0.00%     0B / 0B               0.00%     0B / 0B           0B / 0B           0
-153ffb1f8ac7   pts             0.00%     51.72MiB / 3.706GiB   1.36%     71.4MB / 5.64MB   78.4MB / 90.6MB   2
-77b9946dd243   beszel-agent    0.00%     21.33MiB / 3.706GiB   0.56%     0B / 0B           15MB / 0B         10
-979a8827df79   beszel          0.02%     9.855MiB / 3.706GiB   0.26%     39.9kB / 7.04kB   0B / 1.16MB       10
-c404a26f969e   matter-server   0.24%     242.3MiB / 3.706GiB   6.39%     0B / 0B           105MB / 889kB     11
-e48af70a1f92   homeassistant   0.42%     680.1MiB / 3.706GiB   17.92%    0B / 0B           316MB / 158MB     41
-459a970bda84   pihole          0.12%     42.98MiB / 3.706GiB   1.13%     3.32MB / 8.45MB   63.9MB / 28.9MB   23
-32ec846ec6ce   uptime-kuma     0.25%     119.6MiB / 3.706GiB   3.15%     299kB / 48.2kB    0B / 1.92MB       19
+153ffb1f8ac7   pts             0.00%     51.72MiB / 3.706GiB   1.36%     71.5MB / 5.64MB   78.4MB / 90.6MB   2
+77b9946dd243   beszel-agent    0.00%     21.4MiB / 3.706GiB    0.56%     0B / 0B           15MB / 0B         10
+979a8827df79   beszel          0.00%     10.68MiB / 3.706GiB   0.28%     249kB / 46.1kB    0B / 6.1MB        10
+c404a26f969e   matter-server   0.00%     242.9MiB / 3.706GiB   6.40%     0B / 0B           105MB / 938kB     11
+e48af70a1f92   homeassistant   0.89%     680.8MiB / 3.706GiB   17.94%    0B / 0B           316MB / 176MB     42
+459a970bda84   pihole          0.10%     43.51MiB / 3.706GiB   1.15%     3.62MB / 9.35MB   63.9MB / 32.4MB   22
+32ec846ec6ce   uptime-kuma     0.22%     128.1MiB / 3.706GiB   3.38%     1.95MB / 300kB    0B / 13.5MB       19
