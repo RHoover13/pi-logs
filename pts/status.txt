@@ -1,25 +1,25 @@
-== 2026-12-23T20:00:02-05:00 ==
- 20:00:02 up 23:45,  0 users,  load average: 0.31, 0.23, 0.20
+== 2026-12-26T21:00:09-05:00 ==
+ 21:00:09 up 36 min,  0 users,  load average: 0.30, 0.23, 0.24
                total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       394Mi       2.4Gi        71Mi       1.1Gi       3.3Gi
+Mem:           3.7Gi       309Mi       2.8Gi       9.2Mi       650Mi       3.4Gi
 Swap:          2.0Gi          0B       2.0Gi
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda2       917G   10G  870G   2% /
-temp=50.1'C
+temp=42.8'C
 throttled=0x0
 -- top memory --
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root        1177  0.2  2.6 2390928 101256 ?      Ssl  Dec22   3:24 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
-root        1102  0.2  1.4 2178112 54960 ?       Ssl  Dec22   3:13 /usr/bin/containerd
-root        1094  0.1  1.2 1288968 47232 ?       Ssl  Dec22   2:08 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
-ryan        1623  0.0  0.8 117936 32608 ?        Ssl  Dec22   0:02 python -m pts scheduler
-root       22804  0.0  0.8 1294300 31848 ?       Ssl  Dec22   0:16 /beszel serve --http=0.0.0.0:8090
-root         670  0.2  0.7 349624 27992 ?        Ssl  Dec22   3:07 /usr/sbin/NetworkManager --no-daemon
-root           1  0.1  0.3  25256 14612 ?        Ss   Dec22   1:39 /sbin/init
-root         297  0.0  0.3  43196 13128 ?        Ss   Dec22   0:31 /usr/lib/systemd/systemd-journald
-root         671  0.0  0.3  18488 12164 ?        Ss   Dec22   0:02 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+root        1157  0.3  2.5 2456280 100888 ?      Ssl  20:24   0:08 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+root        1087  0.2  1.3 2194480 53636 ?       Ssl  20:24   0:06 /usr/bin/containerd
+root        1075  0.1  1.1 1288968 45836 ?       Ssl  20:24   0:04 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
+ryan        1669  0.1  0.8  44128 32724 ?        Ss   20:24   0:02 python -m pts scheduler
+root        1678  0.0  0.8 1294268 31872 ?       Ssl  20:24   0:01 /beszel serve --http=0.0.0.0:8090
+root         652  0.2  0.5 342896 21084 ?        Ssl  20:24   0:04 /usr/sbin/NetworkManager --no-daemon
+root           1  0.2  0.3  25276 14708 ?        Ss   20:23   0:06 /sbin/init
+root         653  0.0  0.3  18488 12196 ?        Ss   20:24   0:00 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+root         299  0.0  0.2  26740 11284 ?        Ss   20:23   0:01 /usr/lib/systemd/systemd-journald
 -- docker --
-CONTAINER ID   NAME           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O           BLOCK I/O         PIDS
-4ec8adae9c11   pts-intraday   0.00%     0B / 0B               0.00%     0B / 0B           0B / 0B           0
-153ffb1f8ac7   pts            0.00%     55.05MiB / 3.706GiB   1.45%     71.1MB / 5.21MB   84.6MB / 90.1MB   2
-979a8827df79   beszel         0.00%     35.62MiB / 3.706GiB   0.94%     9.19kB / 126B     26.6MB / 5.63MB   10
+CONTAINER ID   NAME           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O         BLOCK I/O         PIDS
+4ec8adae9c11   pts-intraday   0.00%     0B / 0B               0.00%     0B / 0B         0B / 0B           0
+153ffb1f8ac7   pts            0.00%     29.92MiB / 3.706GiB   0.79%     13.2kB / 126B   12.7MB / 8.19kB   1
+979a8827df79   beszel         0.00%     35.09MiB / 3.706GiB   0.92%     8.13kB / 126B   27.1MB / 516kB    10
