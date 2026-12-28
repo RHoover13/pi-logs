@@ -1,25 +1,24 @@
-== 2026-12-28T04:00:02-05:00 ==
- 04:00:02 up 1 day,  7:36,  0 users,  load average: 0.26, 0.24, 0.22
+== 2026-12-28T05:00:02-05:00 ==
+ 05:00:02 up 1 day,  8:36,  0 users,  load average: 0.29, 0.24, 0.22
                total        used        free      shared  buff/cache   available
-Mem:           3.7Gi       416Mi       2.0Gi        69Mi       1.4Gi       3.3Gi
+Mem:           3.7Gi       490Mi       1.9Gi        69Mi       1.4Gi       3.2Gi
 Swap:          2.0Gi          0B       2.0Gi
 Filesystem      Size  Used Avail Use% Mounted on
 /dev/sda2       917G   11G  870G   2% /
-temp=44.3'C
+temp=46.7'C
 throttled=0x0
 -- top memory --
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-root        1157  0.2  2.6 2456792 102620 ?      Ssl  Dec26   4:36 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
-root        1087  0.2  1.3 2194736 53376 ?       Ssl  Dec26   4:23 /usr/bin/containerd
-root        1075  0.3  1.2 1289224 48328 ?       Ssl  Dec26   7:18 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
+root        1157  0.2  2.6 2456792 102480 ?      Ssl  Dec26   4:45 /usr/bin/dockerd -H fd:// --containerd=/run/containerd/containerd.sock
+ryan      191015  102  2.4 502324 93352 ?        Rsl  04:59   0:03 python -m pts.intraday
+root        1087  0.2  1.4 2194736 55136 ?       Ssl  Dec26   4:32 /usr/bin/containerd
+root        1075  0.3  1.2 1289224 47636 ?       Ssl  Dec26   7:32 /usr/sbin/tailscaled --state=/var/lib/tailscale/tailscaled.state --socket=/run/tailscale/tailscaled.sock --port=41641
 ryan        1669  0.0  0.8 117936 32780 ?        Ssl  Dec26   0:02 python -m pts scheduler
-root      161558  0.0  0.7 1294300 30644 ?       Ssl  Dec27   0:03 /beszel serve --http=0.0.0.0:8090
-root         652  0.2  0.7 352184 30492 ?        Ssl  Dec26   4:10 /usr/sbin/NetworkManager --no-daemon
-ryan       22815  0.0  0.4 105644 19096 ?        Ss   Dec26   0:18 /usr/bin/python3 -m http.server 8081 --bind 0.0.0.0
-root           1  0.1  0.3  25604 14956 ?        Ss   Dec26   2:15 /sbin/init
-root         299  0.0  0.3  43192 12832 ?        Ss   Dec26   0:43 /usr/lib/systemd/systemd-journald
+root         652  0.2  0.7 352420 30788 ?        Ssl  Dec26   4:19 /usr/sbin/NetworkManager --no-daemon
+root      161558  0.0  0.7 1294300 30600 ?       Ssl  Dec27   0:04 /beszel serve --http=0.0.0.0:8090
+ryan       22815  0.0  0.4 105644 19096 ?        Ss   Dec26   0:19 /usr/bin/python3 -m http.server 8081 --bind 0.0.0.0
+root         299  0.0  0.3  43192 15080 ?        Ss   Dec26   0:44 /usr/lib/systemd/systemd-journald
 -- docker --
-CONTAINER ID   NAME           CPU %     MEM USAGE / LIMIT     MEM %     NET I/O         BLOCK I/O         PIDS
-4ec8adae9c11   pts-intraday   0.00%     0B / 0B               0.00%     0B / 0B         0B / 0B           0
-153ffb1f8ac7   pts            0.00%     31.99MiB / 3.706GiB   0.84%     234kB / 126B    46.5MB / 67.7MB   2
-979a8827df79   beszel         0.00%     10.46MiB / 3.706GiB   0.28%     4.15kB / 126B   0B / 1.29MB       10
+CONTAINER ID   NAME      CPU %     MEM USAGE / LIMIT     MEM %     NET I/O         BLOCK I/O         PIDS
+153ffb1f8ac7   pts       0.00%     31.99MiB / 3.706GiB   0.84%     241kB / 126B    46.5MB / 67.7MB   2
+979a8827df79   beszel    0.00%     9.527MiB / 3.706GiB   0.25%     4.29kB / 126B   0B / 1.56MB       10
